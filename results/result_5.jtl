@@ -1,0 +1,126 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1756979132847,1168,GET List Users,200,OK,Users Load 1-1,text,true,,2698,123,1,1,https://reqres.in/api/users?page=2,1150,0,1012
+1756979134023,541,GET Single User,200,OK,Users Load 1-1,text,true,,1936,146,1,1,https://reqres.in/api/users/2,540,0,163
+1756979134567,770,POST Create User,201,Created,Users Load 1-1,text,true,,1670,231,1,1,https://reqres.in/api/users,769,0,153
+1756979135340,816,POST Login,200,OK,Users Load 1-1,text,true,,1599,251,1,1,https://reqres.in/api/login,814,0,175
+1756979136158,795,POST Register,200,OK,Users Load 1-1,text,true,,1610,250,2,2,https://reqres.in/api/register,794,0,137
+1756979136730,261,GET List Users,200,OK,Users Load 1-2,text,true,,2698,123,2,2,https://reqres.in/api/users?page=2,260,0,167
+1756979136955,232,GET List Users,200,OK,Users Load 1-1,text,true,,2696,123,2,2,https://reqres.in/api/users?page=2,230,0,133
+1756979136994,230,GET Single User,200,OK,Users Load 1-2,text,true,,1943,146,2,2,https://reqres.in/api/users/2,230,0,138
+1756979137189,234,GET Single User,200,OK,Users Load 1-1,text,true,,1942,146,2,2,https://reqres.in/api/users/2,233,0,143
+1756979137225,749,POST Create User,201,Created,Users Load 1-2,text,true,,1666,231,2,2,https://reqres.in/api/users,749,0,132
+1756979137423,763,POST Create User,201,Created,Users Load 1-1,text,true,,1666,231,2,2,https://reqres.in/api/users,763,0,130
+1756979137975,824,POST Login,200,OK,Users Load 1-2,text,true,,1607,251,2,2,https://reqres.in/api/login,823,0,142
+1756979138187,736,POST Login,200,OK,Users Load 1-1,text,true,,1607,251,2,2,https://reqres.in/api/login,736,0,128
+1756979138799,756,POST Register,200,OK,Users Load 1-2,text,true,,1614,250,2,2,https://reqres.in/api/register,755,0,133
+1756979138924,751,POST Register,200,OK,Users Load 1-1,text,true,,1614,250,2,2,https://reqres.in/api/register,749,0,136
+1756979139556,246,GET List Users,200,OK,Users Load 1-2,text,true,,2696,123,2,2,https://reqres.in/api/users?page=2,246,0,158
+1756979139678,251,GET List Users,200,OK,Users Load 1-1,text,true,,2696,123,2,2,https://reqres.in/api/users?page=2,250,0,161
+1756979139803,240,GET Single User,200,OK,Users Load 1-2,text,true,,1942,146,2,2,https://reqres.in/api/users/2,238,0,147
+1756979139930,233,GET Single User,200,OK,Users Load 1-1,text,true,,1942,146,2,2,https://reqres.in/api/users/2,233,0,146
+1756979140047,769,POST Create User,201,Created,Users Load 1-2,text,true,,1662,231,3,3,https://reqres.in/api/users,768,0,149
+1756979140164,753,POST Create User,201,Created,Users Load 1-1,text,true,,1662,231,3,3,https://reqres.in/api/users,752,0,133
+1756979140715,229,GET List Users,200,OK,Users Load 1-3,text,true,,2697,123,3,3,https://reqres.in/api/users?page=2,229,0,143
+1756979140945,226,GET Single User,200,OK,Users Load 1-3,text,true,,1943,146,3,3,https://reqres.in/api/users/2,226,0,124
+1756979140817,745,POST Login,200,OK,Users Load 1-2,text,true,,1611,251,3,3,https://reqres.in/api/login,744,0,130
+1756979141171,492,POST Create User,201,Created,Users Load 1-3,text,true,,1670,231,3,3,https://reqres.in/api/users,491,0,124
+1756979140917,751,POST Login,200,OK,Users Load 1-1,text,true,,1611,251,3,3,https://reqres.in/api/login,750,0,135
+1756979141669,497,POST Register,200,OK,Users Load 1-1,text,true,,1618,250,3,3,https://reqres.in/api/register,496,0,128
+1756979141562,777,POST Register,200,OK,Users Load 1-2,text,true,,1618,250,3,3,https://reqres.in/api/register,777,0,146
+1756979142166,215,GET List Users,200,OK,Users Load 1-1,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,214,0,132
+1756979141664,745,POST Login,200,OK,Users Load 1-3,text,true,,1611,251,3,3,https://reqres.in/api/login,744,0,133
+1756979142340,210,GET List Users,200,OK,Users Load 1-2,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,210,0,123
+1756979142381,222,GET Single User,200,OK,Users Load 1-1,text,true,,1942,146,3,3,https://reqres.in/api/users/2,222,0,131
+1756979142550,227,GET Single User,200,OK,Users Load 1-2,text,true,,1942,146,3,3,https://reqres.in/api/users/2,227,0,137
+1756979142409,732,POST Register,200,OK,Users Load 1-3,text,true,,1606,250,3,3,https://reqres.in/api/register,731,0,125
+1756979142604,737,POST Create User,201,Created,Users Load 1-1,text,true,,1658,231,3,3,https://reqres.in/api/users,736,0,126
+1756979143144,224,GET List Users,200,OK,Users Load 1-3,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,224,0,131
+1756979142778,740,POST Create User,201,Created,Users Load 1-2,text,true,,1658,231,3,3,https://reqres.in/api/users,740,0,131
+1756979143369,210,GET Single User,200,OK,Users Load 1-3,text,true,,1942,146,3,3,https://reqres.in/api/users/2,209,0,124
+1756979143343,797,POST Login,200,OK,Users Load 1-1,text,true,,1599,251,3,3,https://reqres.in/api/login,796,0,143
+1756979143519,749,POST Login,200,OK,Users Load 1-2,text,true,,1599,251,3,3,https://reqres.in/api/login,749,0,136
+1756979143580,768,POST Create User,201,Created,Users Load 1-3,text,true,,1658,231,3,3,https://reqres.in/api/users,767,0,141
+1756979144140,741,POST Register,200,OK,Users Load 1-1,text,true,,1610,250,4,4,https://reqres.in/api/register,740,0,132
+1756979144720,232,GET List Users,200,OK,Users Load 1-4,text,true,,2697,123,4,4,https://reqres.in/api/users?page=2,230,0,147
+1756979144269,753,POST Register,200,OK,Users Load 1-2,text,true,,1610,250,4,4,https://reqres.in/api/register,752,0,132
+1756979144349,750,POST Login,200,OK,Users Load 1-3,text,true,,1603,251,4,4,https://reqres.in/api/login,750,0,134
+1756979144881,232,GET List Users,200,OK,Users Load 1-1,text,true,,2696,123,4,4,https://reqres.in/api/users?page=2,231,0,136
+1756979144954,235,GET Single User,200,OK,Users Load 1-4,text,true,,1943,146,4,4,https://reqres.in/api/users/2,235,0,138
+1756979145022,223,GET List Users,200,OK,Users Load 1-2,text,true,,2696,123,4,4,https://reqres.in/api/users?page=2,223,0,136
+1756979145113,241,GET Single User,200,OK,Users Load 1-1,text,true,,1944,146,4,4,https://reqres.in/api/users/2,241,0,157
+1756979145246,220,GET Single User,200,OK,Users Load 1-2,text,true,,1943,146,4,4,https://reqres.in/api/users/2,220,0,137
+1756979145099,748,POST Register,200,OK,Users Load 1-3,text,true,,1610,250,4,4,https://reqres.in/api/register,747,0,132
+1756979145190,764,POST Create User,201,Created,Users Load 1-4,text,true,,1662,231,4,4,https://reqres.in/api/users,763,0,145
+1756979145467,491,POST Create User,201,Created,Users Load 1-2,text,true,,1662,231,4,4,https://reqres.in/api/users,491,0,128
+1756979145847,223,GET List Users,200,OK,Users Load 1-3,text,true,,2696,123,4,4,https://reqres.in/api/users?page=2,223,0,131
+1756979145355,730,POST Create User,201,Created,Users Load 1-1,text,true,,1662,231,4,4,https://reqres.in/api/users,729,0,121
+1756979146071,216,GET Single User,200,OK,Users Load 1-3,text,true,,1943,146,4,4,https://reqres.in/api/users/2,214,0,126
+1756979146085,470,POST Login,200,OK,Users Load 1-1,text,true,,1603,251,4,4,https://reqres.in/api/login,470,0,126
+1756979145954,737,POST Login,200,OK,Users Load 1-4,text,true,,1607,251,4,4,https://reqres.in/api/login,736,0,125
+1756979145959,749,POST Login,200,OK,Users Load 1-2,text,true,,1607,251,4,4,https://reqres.in/api/login,748,0,121
+1756979146288,743,POST Create User,201,Created,Users Load 1-3,text,true,,1666,231,4,4,https://reqres.in/api/users,742,0,132
+1756979146692,482,POST Register,200,OK,Users Load 1-4,text,true,,1614,250,4,4,https://reqres.in/api/register,481,0,132
+1756979146556,753,POST Register,200,OK,Users Load 1-1,text,true,,1614,250,4,4,https://reqres.in/api/register,752,0,140
+1756979147175,218,GET List Users,200,OK,Users Load 1-4,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,217,0,128
+1756979146708,766,POST Register,200,OK,Users Load 1-2,text,true,,1614,250,3,3,https://reqres.in/api/register,765,0,139
+1756979147393,222,GET Single User,200,OK,Users Load 1-4,text,true,,1943,146,3,3,https://reqres.in/api/users/2,222,0,126
+1756979147475,233,GET List Users,200,OK,Users Load 1-2,text,true,,2697,123,3,3,https://reqres.in/api/users?page=2,232,0,131
+1756979147032,735,POST Login,200,OK,Users Load 1-3,text,true,,1611,251,3,3,https://reqres.in/api/login,735,0,133
+1756979147708,206,GET Single User,200,OK,Users Load 1-2,text,true,,1943,146,3,3,https://reqres.in/api/users/2,205,0,127
+1756979147616,479,POST Create User,201,Created,Users Load 1-4,text,true,,1670,231,3,3,https://reqres.in/api/users,478,0,130
+1756979147768,486,POST Register,200,OK,Users Load 1-3,text,true,,1618,250,3,3,https://reqres.in/api/register,485,0,127
+1756979148253,206,GET List Users,200,OK,Users Load 1-3,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,205,0,124
+1756979148094,483,POST Login,200,OK,Users Load 1-4,text,true,,1607,251,3,3,https://reqres.in/api/login,482,0,129
+1756979147913,736,POST Create User,201,Created,Users Load 1-2,text,true,,1666,231,3,3,https://reqres.in/api/users,734,0,128
+1756979148459,268,GET Single User,200,OK,Users Load 1-3,text,true,,1944,146,4,4,https://reqres.in/api/users/2,267,0,167
+1756979148712,246,GET List Users,200,OK,Users Load 1-5,text,true,,2698,123,4,4,https://reqres.in/api/users?page=2,246,0,135
+1756979148650,479,POST Login,200,OK,Users Load 1-2,text,true,,1607,251,4,4,https://reqres.in/api/login,479,0,136
+1756979148959,207,GET Single User,200,OK,Users Load 1-5,text,true,,1943,146,4,4,https://reqres.in/api/users/2,206,0,126
+1756979148578,768,POST Register,200,OK,Users Load 1-4,text,true,,1614,250,4,4,https://reqres.in/api/register,767,0,146
+1756979148727,741,POST Create User,201,Created,Users Load 1-3,text,true,,1665,231,4,4,https://reqres.in/api/users,741,0,131
+1756979149347,221,GET List Users,200,OK,Users Load 1-4,text,true,,2696,123,4,4,https://reqres.in/api/users?page=2,220,0,126
+1756979149129,480,POST Register,200,OK,Users Load 1-2,text,true,,1617,250,4,4,https://reqres.in/api/register,479,0,135
+1756979149569,276,GET Single User,200,OK,Users Load 1-4,text,true,,1944,146,3,3,https://reqres.in/api/users/2,275,0,128
+1756979149166,737,POST Create User,201,Created,Users Load 1-5,text,true,,1668,231,3,3,https://reqres.in/api/users,737,0,125
+1756979149469,498,POST Login,200,OK,Users Load 1-3,text,true,,1610,251,3,3,https://reqres.in/api/login,498,0,134
+1756979149845,474,POST Create User,201,Created,Users Load 1-4,text,true,,1669,231,3,3,https://reqres.in/api/users,472,0,134
+1756979149904,465,POST Login,429,Too Many Requests,Users Load 1-5,text,false,,1675,251,3,3,https://reqres.in/api/login,465,0,123
+1756979149968,746,POST Register,429,Too Many Requests,Users Load 1-3,text,false,,1679,250,3,3,https://reqres.in/api/register,745,0,131
+1756979150371,475,POST Register,429,Too Many Requests,Users Load 1-5,text,false,,1679,250,3,3,https://reqres.in/api/register,475,0,122
+1756979150714,218,GET List Users,200,OK,Users Load 1-3,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,217,0,131
+1756979150320,733,POST Login,429,Too Many Requests,Users Load 1-4,text,false,,1679,251,3,3,https://reqres.in/api/login,733,0,129
+1756979150847,216,GET List Users,200,OK,Users Load 1-5,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,216,0,133
+1756979150933,232,GET Single User,200,OK,Users Load 1-3,text,true,,1943,146,3,3,https://reqres.in/api/users/2,231,0,131
+1756979151064,217,GET Single User,200,OK,Users Load 1-5,text,true,,1943,146,3,3,https://reqres.in/api/users/2,216,0,133
+1756979151053,487,POST Register,429,Too Many Requests,Users Load 1-4,text,false,,1679,250,3,3,https://reqres.in/api/register,486,0,136
+1756979151541,216,GET List Users,200,OK,Users Load 1-4,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,215,0,132
+1756979151282,501,POST Create User,429,Too Many Requests,Users Load 1-5,text,false,,1666,231,3,3,https://reqres.in/api/users,500,0,137
+1756979151758,213,GET Single User,200,OK,Users Load 1-4,text,true,,1943,146,3,3,https://reqres.in/api/users/2,212,0,128
+1756979151166,842,POST Create User,429,Too Many Requests,Users Load 1-3,text,false,,1666,231,3,3,https://reqres.in/api/users,841,0,140
+1756979151783,502,POST Login,429,Too Many Requests,Users Load 1-5,text,false,,1667,251,3,3,https://reqres.in/api/login,501,0,130
+1756979152009,480,POST Login,429,Too Many Requests,Users Load 1-3,text,false,,1667,251,3,3,https://reqres.in/api/login,479,0,133
+1756979151972,743,POST Create User,429,Too Many Requests,Users Load 1-4,text,false,,1662,231,3,3,https://reqres.in/api/users,742,0,126
+1756979152286,497,POST Register,429,Too Many Requests,Users Load 1-5,text,false,,1663,250,3,3,https://reqres.in/api/register,496,0,138
+1756979152785,216,GET List Users,200,OK,Users Load 1-5,text,true,,2696,123,3,3,https://reqres.in/api/users?page=2,216,0,131
+1756979153002,225,GET Single User,200,OK,Users Load 1-5,text,true,,1943,146,3,3,https://reqres.in/api/users/2,225,0,133
+1756979152491,758,POST Register,429,Too Many Requests,Users Load 1-3,text,false,,1663,250,3,3,https://reqres.in/api/register,757,0,143
+1756979152717,745,POST Login,429,Too Many Requests,Users Load 1-4,text,false,,1663,251,2,2,https://reqres.in/api/login,745,0,139
+1756979153228,739,POST Create User,429,Too Many Requests,Users Load 1-5,text,false,,1662,231,2,2,https://reqres.in/api/users,737,0,123
+1756979153463,751,POST Register,429,Too Many Requests,Users Load 1-4,text,false,,1663,250,2,2,https://reqres.in/api/register,750,0,142
+1756979154214,215,GET List Users,200,OK,Users Load 1-4,text,true,,2696,123,2,2,https://reqres.in/api/users?page=2,214,0,135
+1756979154430,224,GET Single User,200,OK,Users Load 1-4,text,true,,1943,146,2,2,https://reqres.in/api/users/2,223,0,138
+1756979153968,737,POST Login,429,Too Many Requests,Users Load 1-5,text,false,,1675,251,2,2,https://reqres.in/api/login,737,0,131
+1756979154706,485,POST Register,429,Too Many Requests,Users Load 1-5,text,false,,1675,250,2,2,https://reqres.in/api/register,485,0,136
+1756979154656,732,POST Create User,429,Too Many Requests,Users Load 1-4,text,false,,1674,231,2,2,https://reqres.in/api/users,732,0,126
+1756979155192,224,GET List Users,200,OK,Users Load 1-5,text,true,,2696,123,2,2,https://reqres.in/api/users?page=2,224,0,146
+1756979155416,225,GET Single User,200,OK,Users Load 1-5,text,true,,1943,146,2,2,https://reqres.in/api/users/2,224,0,129
+1756979155389,745,POST Login,429,Too Many Requests,Users Load 1-4,text,false,,1667,251,2,2,https://reqres.in/api/login,744,0,131
+1756979155642,749,POST Create User,429,Too Many Requests,Users Load 1-5,text,false,,1666,231,2,2,https://reqres.in/api/users,748,0,137
+1756979156135,493,POST Register,429,Too Many Requests,Users Load 1-4,text,false,,1671,250,2,2,https://reqres.in/api/register,492,0,136
+1756979156392,760,POST Login,429,Too Many Requests,Users Load 1-5,text,false,,1671,251,1,1,https://reqres.in/api/login,759,0,139
+1756979157153,751,POST Register,429,Too Many Requests,Users Load 1-5,text,false,,1671,250,1,1,https://reqres.in/api/register,750,0,136
+1756979157906,236,GET List Users,200,OK,Users Load 1-5,text,true,,2697,123,1,1,https://reqres.in/api/users?page=2,235,0,140
+1756979158142,224,GET Single User,200,OK,Users Load 1-5,text,true,,1943,146,1,1,https://reqres.in/api/users/2,222,0,134
+1756979158367,746,POST Create User,429,Too Many Requests,Users Load 1-5,text,false,,1662,231,1,1,https://reqres.in/api/users,746,0,137
+1756979159113,732,POST Login,429,Too Many Requests,Users Load 1-5,text,false,,1683,251,1,1,https://reqres.in/api/login,731,0,128
+1756979159846,738,POST Register,429,Too Many Requests,Users Load 1-5,text,false,,1667,250,1,1,https://reqres.in/api/register,738,0,130
